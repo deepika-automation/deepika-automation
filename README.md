@@ -1,4 +1,16 @@
-## Hi there 👋
+Hi 👋 I'm Deepika Yadav
+
+🔹 Automation Tester | Selenium | Java  
+🔹 Manual, Automation & API Testing  
+🔹 Tools: Selenium, Java, TestNG, Maven, Jira, Postman  
+🔹 Framework: Page Object Model (POM)
+
+📌 Projects:
+- School Management System (CRM-based)
+- OrangeHRM Automation
+
+📫 Email: deepikay0509@gmail.com  
+🔗 LinkedIn: https://linkedin.com/in/deepika-yadav-1a0694383
 
 <!--
 **deepika-automation/deepika-automation** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
